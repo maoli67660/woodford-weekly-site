@@ -1,0 +1,12 @@
+{
+  "name": "Woodford Weekly",
+  "short_name": "Woodford",
+  "description": "Your Local Intelligence Briefing",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F3EA",
+  "theme_color": "#1F3D2B",
+  "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+            { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }]
+}
